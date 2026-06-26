@@ -1,0 +1,6 @@
+__pycache__
+.venv
+models
+emotion[1-10]
+checkpotints
+
