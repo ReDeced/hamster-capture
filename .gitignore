@@ -3,4 +3,5 @@ __pycache__
 models
 emotion[1-10]
 checkpoints
+emotions
 
